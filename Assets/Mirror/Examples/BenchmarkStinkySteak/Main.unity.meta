@@ -1,14 +1,7 @@
 fileFormatVersion: 2
-guid: 393c36e6cf143564db4e862f12027c11
+guid: 8dfc1f56d113a5e3db2fc22d2e860bed
 DefaultImporter:
   externalObjects: {}
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 129321
-  packageName: Mirror
-  packageVersion: 96.0.1
-  assetPath: Assets/Mirror/Examples/BenchmarkStinkySteak/Main.unity
-  uploadId: 736421
